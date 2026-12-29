@@ -155,6 +155,17 @@ section{padding:64px 0}
 .hero .role::after,.cta{margin-inline:auto}.hero .tags{justify-content:center}
 .hero p{font-size:20px}.hero .tag,.hero .chip{font-size:15px}
 .cta{max-width:560px}.cta .btn,.cta .fill{font-size:18px}}
+/* Project picker: phone and tablet */
+@media(max-width:1024px){
+.rgx-desk{grid-template-columns:minmax(0,1fr);gap:18px}
+.rgx-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;overflow:visible;border:0}
+.rgx-tab{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card)}
+.rgx-tab strong{font-size:18px}
+.rgx-tab[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.rgx-tab[aria-selected=true] strong{color:var(--bg)}}
+@media(max-width:600px){
+.rgx-index{grid-template-columns:minmax(0,1fr);gap:8px}
+.rgx-tab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 12px;min-height:56px;padding:12px 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
